@@ -1,0 +1,15 @@
+{
+  "numberStyle": "编号样式",
+  "reset": "恢复思源默认",
+  "pdf": "PDF 使用自定义编号",
+  "pdfHint": "适用于思源自带的 PDF 导出。保存后，下次打开导出预览时生效。",
+  "word": "Word 使用自定义编号",
+  "wordHint": "启用后，从文档标题块标的「插件 → 导出 Word」导出当前文档。",
+  "keepCircle": "超过 20 继续带圈",
+  "keepCircleHint": "适用于编辑器和已开启转换的 PDF。Word 从 21 起使用普通数字，并保留自动编号。",
+  "exportWord": "导出 Word",
+  "exporting": "正在导出 Word…",
+  "styleError": "无法保存编号样式。",
+  "storageError": "无法读取或保存插件设置。",
+  "exportError": "无法导出 Word。"
+}

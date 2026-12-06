@@ -1,0 +1,15 @@
+{
+  "numberStyle": "Numbering style",
+  "reset": "Restore SiYuan default",
+  "pdf": "Use custom numbering in PDF",
+  "pdfHint": "Applies the next time you open SiYuan’s PDF export preview.",
+  "word": "Use custom numbering in Word",
+  "wordHint": "Use Plugins → Export Word in the document title menu to export the current document.",
+  "keepCircle": "Keep circles beyond 20",
+  "keepCircleHint": "Applies to the editor and converted PDFs. Word uses plain numbers from 21 onward and keeps automatic numbering.",
+  "exportWord": "Export Word",
+  "exporting": "Exporting Word document…",
+  "styleError": "Could not save the numbering style.",
+  "storageError": "Could not read or save plugin settings.",
+  "exportError": "Could not export the Word document."
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>有序列表编号 · 图标与说明图</title>
+<style>
+    * { box-sizing: border-box; }
+    html { font-family: "Segoe UI", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif; }
+    body { margin: 0; color: #172b23; }
+    .mark {
+        display: grid;
+        width: 10em;
+        height: 10em;
+        padding: 1.6em 1.66em;
+        grid-template-rows: repeat(3, 1fr);
+        align-items: center;
+        border-radius: 2.15em;
+        background: linear-gradient(145deg, #297565, #184f45 78%);
+        color: #f3fffb;
+        font-family: "Segoe UI", sans-serif;
+        font-size: 16px;
+    }
+    .mark div { display: flex; align-items: center; gap: .72em; }
+    .mark b { width: 1.14em; font-size: 1.79em; line-height: 1; font-weight: 750; }
+    .mark i { flex: 1; height: .47em; border-radius: 10em; background: #d4f2e8; }
+    .mark div:last-child i { margin-right: .95em; }
+    .mark-small { font-size: 6.6px; }
+
+    #preview {
+        width: 1024px;
+        height: 768px;
+        padding: 50px 55px;
+        background: radial-gradient(ellipse at 99% 0%, #d6ebe1, transparent 55%), #f3f5ee;
+    }
+    header { display: flex; gap: 22px; align-items: center; }
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 43px; line-height: 1.1; letter-spacing: -.03em; font-weight: 750; }
+    header p { margin-top: 10px; color: #4b6159; font-size: 20px; }
+    nav {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin: 27px 0 21px;
+        color: #35574c;
+        font-size: 17px;
+        font-weight: 650;
+    }
+    nav span { padding: 8px 13px; border-radius: 8px; background: #fff; }
+    nav strong { padding: 8px 14px; border-radius: 8px; background: #225849; color: #fff; }
+    nav b { color: #608678; }
+
+    .example {
+        position: relative;
+        display: grid;
+        grid-template-columns: 52% 48%;
+        min-height: 326px;
+        overflow: hidden;
+        border: 1px solid #d6e4dc;
+        border-radius: 21px;
+        background: #fff;
+        box-shadow: 0 14px 33px #183d2d0c;
+    }
+    .document { padding: 28px 28px 25px 33px; }
+    h2 { font-size: 25px; line-height: 1.2; }
+    .sample { margin: 21px 0 0; padding: 0; list-style: none; font-size: 23px; }
+    .sample li { padding: 7px 0; }
+    .sample .row { display: flex; align-items: baseline; gap: 13px; }
+    .sample .index { color: #256553; font-family: "Cascadia Mono", Consolas, "Microsoft YaHei UI", monospace; font-weight: 600; }
+    .sample > li > .row .index { min-width: 26px; text-align: right; }
+    .sample .nested { margin: 8px 0 0 13px; padding: 0 0 0 24px; border-left: 2px solid #d4e7dc; list-style: none; color: #3a5048; font-size: 20px; }
+    .sample .nested li { padding: 5px 0; }
+    .sample .nested .index { min-width: 38px; }
+    .options { padding: 27px 27px 24px 23px; background: #f8fbf8; border-left: 1px solid #e2ebe3; }
+    .options h3 { font-size: 21px; }
+    .options ul { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 9px; list-style: none; margin: 15px 0; padding: 0; }
+    .options li { padding: 7px 12px; min-height: 39px; border-radius: 7px; color: #293f37; font-size: 17px; }
+    .options .chosen { display: flex; justify-content: space-between; align-items: baseline; color: #184b3e; background: #dcefe5; font-weight: 700; }
+    .options .reset { color: #52665d; }
+
+    footer {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        margin-top: 22px;
+        padding: 19px 22px;
+        border: 1px solid #d3e3db;
+        border-radius: 13px;
+        background: #ffffffa6;
+    }
+    footer strong { font-size: 18px; color: #184a3c; white-space: nowrap; }
+    footer p { color: #40574e; font-size: 17px; }
+</style>
+<div id="icon" class="mark" role="img" aria-label="有序列表图标">
+    <div><b>1.</b><i></i></div>
+    <div><b>2.</b><i></i></div>
+    <div><b>3.</b><i></i></div>
+</div>
+<article id="preview">
+    <header>
+        <div class="mark mark-small" aria-hidden="true">
+            <div><b>1.</b><i></i></div>
+            <div><b>2.</b><i></i></div>
+            <div><b>3.</b><i></i></div>
+        </div>
+        <div>
+            <h1>有序列表编号</h1>
+            <p>从列表项的块标为当前一组选择编号样式。</p>
+        </div>
+    </header>
+    <nav aria-label="操作路径">
+        <span>块标</span><b aria-hidden="true">→</b><span>插件</span><b aria-hidden="true">→</b><strong>编号样式</strong>
+    </nav>
+    <section class="example" aria-label="编号样式示例">
+        <div class="document">
+            <h2>写作提纲</h2>
+            <ol class="sample">
+                <li>
+                    <div class="row"><span class="index">a.</span>准备材料</div>
+                    <ol class="nested">
+                        <li class="row"><span class="index">[1]</span>收集参考</li>
+                        <li class="row"><span class="index">[2]</span>整理提纲</li>
+                    </ol>
+                </li>
+                <li><div class="row"><span class="index">b.</span>撰写初稿</div></li>
+            </ol>
+        </div>
+        <div class="options">
+            <h3>编号样式</h3>
+            <ul>
+                <li>1. 2.</li><li class="chosen">a. b. <span>✓</span></li>
+                <li>A. B.</li><li>i. ii.</li>
+                <li>I. II.</li><li>(1) (2)</li>
+                <li>[1] [2]</li><li>一. 二.</li>
+                <li>① ②</li><li class="reset">恢复思源默认</li>
+            </ul>
+        </div>
+    </section>
+    <footer>
+        <strong>PDF / Word</strong>
+        <p>在插件设置分别开启编号转换。导出的 Word 列表可以继续自动编号。</p>
+    </footer>
+</article>

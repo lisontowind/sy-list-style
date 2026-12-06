@@ -1,0 +1,18 @@
+{
+  "name": "sy-list-style",
+  "author": "lisontowind",
+  "url": "https://github.com/lisontowind/sy-list-style",
+  "version": "0.1.4",
+  "minAppVersion": "3.8.12",
+  "backends": ["windows"],
+  "frontends": ["desktop", "desktop-window"],
+  "displayName": { "default": "Ordered List Numbering", "zh-CN": "有序列表编号" },
+  "description": {
+    "default": "Change the numbering style of a list and carry it over to PDF or Word.",
+    "zh-CN": "通过块标修改有序列表的编号样式，并可应用到 PDF 或 Word 导出。"
+  },
+  "readme": { "default": "README.md", "zh-CN": "README.md" },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "keywords": ["有序列表", "编号", "ordered list", "numbering"]
+}
