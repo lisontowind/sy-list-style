@@ -1,8 +1,8 @@
 {
   "name": "sy-list-style",
-  "author": "lisontowind",
-  "url": "https://github.com/lisontowind/sy-list-style",
-  "version": "0.1.4",
+  "author": "XinJZhou",
+  "url": "https://github.com/XinJZhou/sy-list-style",
+  "version": "0.1.5",
   "minAppVersion": "3.8.12",
   "backends": ["windows"],
   "frontends": ["desktop", "desktop-window"],

@@ -7,7 +7,7 @@
 ## 本地安装
 
 1. 在思源的「设置 → 关于」查看工作空间目录。
-2. 下载 [GitHub Release 的 package.zip](https://github.com/lisontowind/sy-list-style/releases/latest/download/package.zip)，解压到该工作空间的 `data/plugins/sy-list-style`。解压后 `plugin.json` 应直接位于 `sy-list-style` 文件夹中。
+2. 下载 [GitHub Release 的 package.zip](https://github.com/XinJZhou/sy-list-style/releases/latest/download/package.zip)，解压到该工作空间的 `data/plugins/sy-list-style`。解压后 `plugin.json` 应直接位于 `sy-list-style` 文件夹中。
 3. 重启思源，在「设置 → 集市 → 已下载 → 插件」启用「有序列表编号」。
 
 ## 使用
